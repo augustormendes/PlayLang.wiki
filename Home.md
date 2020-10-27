@@ -1,6 +1,6 @@
 ### PlayLang
 
-A linguagem PlayLang permite que você construa jogos do estilo "Choose your own adventure" de forma rápida e intuitiva. Um jogo é composto primariamente por variáveis, cenas e escolhas. Uma boa forma de compreender a estrutura de um jogo gerado pela linguagem é pensar numa máquina de estados finita.
+A linguagem PlayLang permite que você construa jogos do estilo "Choose your own adventure" de forma rápida e intuitiva. Um jogo é composto primariamente por variáveis, cenas e escolhas. Uma boa forma de compreender a estrutura de um jogo gerado pela linguagem é pensar numa máquina de estados finita. Esse projeto foi desenvolvido para a disciplina de Construção de Compiladores.
 
 [[images/example.png]]
 
